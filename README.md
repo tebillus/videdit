@@ -20,6 +20,7 @@ Usage:
 - TAB — toggle view/edit mode
 - Edit mode: 1/2/3 selects clip, T places video at playhead, A places audio, C clears 2 seconds (48 frames)
 
+
 this was made with with ffmpeg and raylib
 
 haven't tested it out fully yet, but it does alternate between forms in its current state
